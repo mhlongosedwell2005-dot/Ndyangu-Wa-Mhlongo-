@@ -1,0 +1,138 @@
+[
+  {
+    "id": "INF-FOSSO-001",
+    "cluster": "Core AI & Edge Infra",
+    "parent": "Ndyangu Wa Mhlongo",
+    "name": "FOSSO Local Daemon (:8000)",
+    "status": "Local Prototype",
+    "compliance_note": "Loopback 127.0.0.1; SQLCipher key mode 600"
+  },
+  {
+    "id": "INF-MPHONE-001",
+    "cluster": "Mobile & Edge Infra",
+    "parent": "Ndyangu Wa Mhlongo",
+    "name": "Miphone-netd Local Daemon (:8088)",
+    "status": "Local Prototype",
+    "compliance_note": "Loopback 127.0.0.1; zero-cloud"
+  },
+  {
+    "id": "INF-BPMAI-001",
+    "cluster": "Core AI & Edge Infra",
+    "parent": "BPM AI",
+    "name": "BPM AI Continuum (:8099)",
+    "status": "Local Prototype",
+    "compliance_note": "Loopback 127.0.0.1; 1 worker"
+  },
+  {
+    "id": "NET-ZTE-001",
+    "cluster": "Network & Connectivity",
+    "parent": "Ndyangu Wa Mhlongo",
+    "name": "ZTE G5TS Link Controller",
+    "status": "Local Prototype",
+    "compliance_note": "Blocks 0.0.0.0 on 4G/CGNAT"
+  },
+  {
+    "id": "ENT-BPMG-001",
+    "cluster": "Enterprise",
+    "parent": "BPM GROUP (PTY) LTD",
+    "name": "BPM GROUP Holding Entity",
+    "status": "Spec",
+    "compliance_note": "Separate from SINAFC ops"
+  },
+  {
+    "id": "FIN-BPMDB-001",
+    "cluster": "Finance",
+    "parent": "BPM GROUP (PTY) LTD",
+    "name": "BPM DigitalBank",
+    "status": "Concept",
+    "compliance_note": "Replaces legacy BMW Digital Bank label"
+  },
+  {
+    "id": "FIN-MADC-001",
+    "cluster": "Finance",
+    "parent": "Ndyangu Wa Mhlongo",
+    "name": "Mhlongo African Digital Coin (MADC)",
+    "status": "Concept",
+    "compliance_note": "Target valuation unverified; requires licensing"
+  },
+  {
+    "id": "EDU-AIEDU-001",
+    "cluster": "Education",
+    "parent": "Ndyangu Wa Mhlongo",
+    "name": "Mhlongo's Online AI-EDU College",
+    "status": "Spec",
+    "compliance_note": "Independent digital education initiative"
+  },
+  {
+    "id": "GOV-SINAFC-001",
+    "cluster": "Institutional",
+    "parent": "SINAFC",
+    "name": "SINAFC Constitutional & Data Ops",
+    "status": "Spec",
+    "compliance_note": "Isolated from BPM commercial data; POPIA"
+  },
+  {
+    "id": "ENT-SEDWELL-001",
+    "cluster": "Enterprise",
+    "parent": "Ndyangu Wa Mhlongo",
+    "name": "Sedwell Mhlongo Independent Digital Solutions and Enterprise CC",
+    "status": "Spec",
+    "compliance_note": "Renamed from Sedwell International Digital Solutions"
+  },
+  {
+    "id": "INF-ERHSCD-001",
+    "cluster": "Core AI & Edge Infra",
+    "parent": "Ndyangu Wa Mhlongo",
+    "name": "ERHSCD 59-Level Continuity Architecture",
+    "status": "Concept",
+    "compliance_note": "Conceptual framing only; bounded by local Termux runtime"
+  },
+  {
+    "id": "NET-BLUFI-001",
+    "cluster": "Network & Connectivity",
+    "parent": "Ndyangu Wa Mhlongo",
+    "name": "BluFi UDP/BLE Discovery Protocol",
+    "status": "Concept",
+    "compliance_note": "UDP port 9999 / BLE pairing architecture"
+  },
+  {
+    "id": "AUTO-BPMAUTO-001",
+    "cluster": "Transport & Mobility",
+    "parent": "BPM GROUP (PTY) LTD",
+    "name": "BPM Auto AI Ecosystem",
+    "status": "Concept",
+    "compliance_note": "Automotive & fleet logistics planning"
+  },
+  {
+    "id": "AUTO-JACKAL-001",
+    "cluster": "Transport & Mobility",
+    "parent": "BPM GROUP (PTY) LTD",
+    "name": "JACKAL Automotive & Aerospace Programme",
+    "status": "Concept",
+    "compliance_note": "Unverified engineering/certification concepts"
+  },
+  {
+    "id": "CRE-ROOTED-001",
+    "cluster": "Culture & Creativity",
+    "parent": "Ndyangu Wa Mhlongo",
+    "name": "R.O.O.T.E.D Creative Studio & Lyric Registry",
+    "status": "Spec",
+    "compliance_note": "Lyric & creative registry scope"
+  },
+  {
+    "id": "HER-BYANGU-001",
+    "cluster": "Heritage & Preservation",
+    "parent": "Ndyangu Wa Mhlongo",
+    "name": "Mpho Desmond Mhlongo (Byangu) Tribute Archive",
+    "status": "Spec",
+    "compliance_note": "Family heritage & remembrance record"
+  },
+  {
+    "id": "SEC-MASTERLOCK-001",
+    "cluster": "Security & Privacy",
+    "parent": "Ndyangu Wa Mhlongo",
+    "name": "Master Lock Toolkit & SQLCipher Vault",
+    "status": "Local Prototype",
+    "compliance_note": "Mode 600 key; zero-cloud loopback"
+  }
+]
